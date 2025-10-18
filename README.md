@@ -13,8 +13,6 @@ This directory contains scripts and configuration for deploying TIA Smart Connec
 	- `.terraform/` - Terraform state and provider files (ignored by git)
 	- `cluster_service/` - Terraform configs for ECS cluster and services
 	- `ec2/` - Terraform configs for EC2 instances
-- `tia_smart-connect.pem` - SSH key for EC2 access (should be kept secure and ignored by git)
-- `.gitignore` - Ensures sensitive and build files are not tracked
 
 ### Usage
 

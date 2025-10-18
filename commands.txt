@@ -1,0 +1,15 @@
+
+# CLI LOGIN
+aws sts get-caller-identity --profile iam-user
+aws ecr get-login-password --region ap-southeast-2 --profile iam-user | docker login --username AWS --password-stdin 912126037556.dkr.ecr.ap-southeast-2.amazonaws.com
+
+# ENTER CONTAINER
+# aws ecs execute-command --cluster tia-ecs-cluster --task 200fc6ab4a0940af944d9a6454a3e4cc --container tia-website-container --interactive --command "/bin/bash" --profile iam-user
+
+# EC2 ECR LOGIN
+aws ecr get-login-password --region ap-southeast-2 --profile iam-user | docker login --username AWS --password-stdin 912126037556.dkr.ecr.ap-southeast-2.amazonaws.com
+
+# FORCE REPLOY
+aws ecs update-service --cluster tia-ecs-cluster --service tia-website-frontend-service --desired-count 0 --profile iam-user
+aws ecs update-service --cluster tia-ecs-cluster --service tia-website-backend-service --desired-count 0 --profile iam-user
+aws ecs update-service --cluster tia-ecs-cluster --service tia-llm-service --desired-count 0 --profile iam-user

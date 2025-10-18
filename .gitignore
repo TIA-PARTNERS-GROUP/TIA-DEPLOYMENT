@@ -1,0 +1,9 @@
+.git
+.terraform/
+.terraform.lock.hcl
+**/.git
+**/.terraform/
+**/.terraform.lock.hcl
+**/.env
+.env
+smart-connect.pem

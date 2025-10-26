@@ -18,4 +18,11 @@ This directory contains scripts and configuration for deploying TIA Smart Connec
 
 1. Copy `env.example` to `.env` and fill in your AWS credentials.
 2. Run `build_repos.sh` to build and deploy the infrastructure.
-3. Use the commands in `commands.txt` for common deployment tasks.
+3. Use the commands in `commands.txt` for help with deploying within EC2 instances or ECS force reployment.
+
+### Note
+
+- cluster_service is incomplete and still needs more network configuration, this is what would be used for production deployment. Feel free to delete or build upon.
+- EC2 is what is being used for now for development purposes.
+- commands.txt is more just example commands, these commands along will not work as they need to by configured with your AWS account and EC2
+- For my info on AWS go to [https://docs.aws.amazon.com/]
